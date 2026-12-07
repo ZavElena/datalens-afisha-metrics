@@ -9,7 +9,8 @@
 
 **[Открыть дашборд →](https://datalens.ru/s4kz9eqehkbud-analiticheskiy-dashbord-pokazateley-yandeks-afisha)**
 
-![Дашборд](<img width="1529" height="858" alt="image" src="https://github.com/user-attachments/assets/22ac7409-9c67-4364-823d-e7b691d5866a" />)
+![Дашборд]
+<img width="1529" height="858" alt="image" src="https://github.com/user-attachments/assets/e259860d-f0a0-4bc8-940b-dcfa26cedbc0" />
 
 ---
 
